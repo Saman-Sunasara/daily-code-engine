@@ -1,6 +1,6 @@
 {
   "project": "daily-project-engine",
-  "total_days": 213,
+  "total_days": 214,
   "days": [
     {
       "day": 1,
@@ -5537,6 +5537,32 @@
           "title": "Release-notes generator CLI from git history (variant 213)",
           "difficulty": "high",
           "file": "days/day213/mini_tools.py"
+        }
+      }
+    },
+    {
+      "day": 214,
+      "date": "2026-11-30",
+      "tasks": {
+        "dsa": {
+          "title": "Segment tree with lazy propagation (variant 214)",
+          "difficulty": "high",
+          "file": "days/day214/data_structures.py"
+        },
+        "networking": {
+          "title": "Selective repeat reliability simulation with out-of-order buffering (variant 214)",
+          "difficulty": "high",
+          "file": "days/day214/networking.py"
+        },
+        "game": {
+          "title": "Enemy finite-state machine with patrol/chase/attack transitions (variant 214)",
+          "difficulty": "high",
+          "file": "days/day214/game_features.py"
+        },
+        "mini_tool": {
+          "title": "Incremental backup CLI using file-hash change detection (variant 214)",
+          "difficulty": "high",
+          "file": "days/day214/mini_tools.py"
         }
       }
     }
