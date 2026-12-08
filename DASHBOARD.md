@@ -1,12 +1,12 @@
 # Dashboard
 
 ## Summary
-- Total days completed: 220
+- Total days completed: 221
 - Categories implemented:
-  - DSA: 220
-  - Networking: 220
-  - Game Features: 220
-  - Mini Tools: 220
+  - DSA: 221
+  - Networking: 221
+  - Game Features: 221
+  - Mini Tools: 221
 
 ## Difficulty Progression
 - Day 1
@@ -1109,6 +1109,11 @@
   - Networking: High (Selective repeat reliability simulation with out-of-order buffering (variant 220))
   - Game: High (Enemy finite-state machine with patrol/chase/attack transitions (variant 220))
   - Tooling: High (Incremental backup CLI using file-hash change detection (variant 220))
+- Day 221
+  - DSA: High (Union-Find + Kruskal minimum spanning tree (variant 221))
+  - Networking: High (UDP heartbeat monitor with liveness detection and retry logic (variant 221))
+  - Game: High (Event-driven combat loop with cooldown system (variant 221))
+  - Tooling: High (Structured log analyzer CLI for level/error aggregation (variant 221))
 
 ## Next-Day Guidance
 - Keep tasks non-repeating and increase complexity with practical constraints.
