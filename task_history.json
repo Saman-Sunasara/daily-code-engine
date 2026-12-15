@@ -1,6 +1,6 @@
 {
   "project": "daily-project-engine",
-  "total_days": 227,
+  "total_days": 228,
   "days": [
     {
       "day": 1,
@@ -5901,6 +5901,32 @@
           "title": "Structured log analyzer CLI for level/error aggregation (variant 227)",
           "difficulty": "high",
           "file": "days/day227/mini_tools.py"
+        }
+      }
+    },
+    {
+      "day": 228,
+      "date": "2026-12-15",
+      "tasks": {
+        "dsa": {
+          "title": "Trie-based autocomplete with frequency ranking (variant 228)",
+          "difficulty": "high",
+          "file": "days/day228/data_structures.py"
+        },
+        "networking": {
+          "title": "AIMD congestion-control simulation with packet-loss response (variant 228)",
+          "difficulty": "high",
+          "file": "days/day228/networking.py"
+        },
+        "game": {
+          "title": "Spatial-hash broad-phase collision detection (variant 228)",
+          "difficulty": "high",
+          "file": "days/day228/game_features.py"
+        },
+        "mini_tool": {
+          "title": "Release-notes generator CLI from git history (variant 228)",
+          "difficulty": "high",
+          "file": "days/day228/mini_tools.py"
         }
       }
     }
