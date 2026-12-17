@@ -1,6 +1,6 @@
 {
   "project": "daily-project-engine",
-  "total_days": 229,
+  "total_days": 230,
   "days": [
     {
       "day": 1,
@@ -5953,6 +5953,32 @@
           "title": "Incremental backup CLI using file-hash change detection (variant 229)",
           "difficulty": "high",
           "file": "days/day229/mini_tools.py"
+        }
+      }
+    },
+    {
+      "day": 230,
+      "date": "2026-12-17",
+      "tasks": {
+        "dsa": {
+          "title": "Union-Find + Kruskal minimum spanning tree (variant 230)",
+          "difficulty": "high",
+          "file": "days/day230/data_structures.py"
+        },
+        "networking": {
+          "title": "UDP heartbeat monitor with liveness detection and retry logic (variant 230)",
+          "difficulty": "high",
+          "file": "days/day230/networking.py"
+        },
+        "game": {
+          "title": "Event-driven combat loop with cooldown system (variant 230)",
+          "difficulty": "high",
+          "file": "days/day230/game_features.py"
+        },
+        "mini_tool": {
+          "title": "Structured log analyzer CLI for level/error aggregation (variant 230)",
+          "difficulty": "high",
+          "file": "days/day230/mini_tools.py"
         }
       }
     }
