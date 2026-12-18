@@ -1398,3 +1398,9 @@ python days/day2/mini_tools.py next-plan --history task_history.json
 - Networking: UDP heartbeat monitor with liveness detection and retry logic (variant 230).
 - Game Feature: Event-driven combat loop with cooldown system (variant 230).
 - Mini Tool: Structured log analyzer CLI for level/error aggregation (variant 230).
+
+## Day 231
+- DSA: Trie-based autocomplete with frequency ranking (variant 231).
+- Networking: AIMD congestion-control simulation with packet-loss response (variant 231).
+- Game Feature: Spatial-hash broad-phase collision detection (variant 231).
+- Mini Tool: Release-notes generator CLI from git history (variant 231).
