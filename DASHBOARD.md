@@ -1,12 +1,12 @@
 # Dashboard
 
 ## Summary
-- Total days completed: 236
+- Total days completed: 237
 - Categories implemented:
-  - DSA: 236
-  - Networking: 236
-  - Game Features: 236
-  - Mini Tools: 236
+  - DSA: 237
+  - Networking: 237
+  - Game Features: 237
+  - Mini Tools: 237
 
 ## Difficulty Progression
 - Day 1
@@ -1189,6 +1189,11 @@
   - Networking: High (UDP heartbeat monitor with liveness detection and retry logic (variant 236))
   - Game: High (Event-driven combat loop with cooldown system (variant 236))
   - Tooling: High (Structured log analyzer CLI for level/error aggregation (variant 236))
+- Day 237
+  - DSA: High (Trie-based autocomplete with frequency ranking (variant 237))
+  - Networking: High (AIMD congestion-control simulation with packet-loss response (variant 237))
+  - Game: High (Spatial-hash broad-phase collision detection (variant 237))
+  - Tooling: High (Release-notes generator CLI from git history (variant 237))
 
 ## Next-Day Guidance
 - Keep tasks non-repeating and increase complexity with practical constraints.
