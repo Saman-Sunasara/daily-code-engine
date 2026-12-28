@@ -1,12 +1,12 @@
 # Dashboard
 
 ## Summary
-- Total days completed: 240
+- Total days completed: 241
 - Categories implemented:
-  - DSA: 240
-  - Networking: 240
-  - Game Features: 240
-  - Mini Tools: 240
+  - DSA: 241
+  - Networking: 241
+  - Game Features: 241
+  - Mini Tools: 241
 
 ## Difficulty Progression
 - Day 1
@@ -1209,6 +1209,11 @@
   - Networking: High (AIMD congestion-control simulation with packet-loss response (variant 240))
   - Game: High (Spatial-hash broad-phase collision detection (variant 240))
   - Tooling: High (Release-notes generator CLI from git history (variant 240))
+- Day 241
+  - DSA: High (Segment tree with lazy propagation (variant 241))
+  - Networking: High (Selective repeat reliability simulation with out-of-order buffering (variant 241))
+  - Game: High (Enemy finite-state machine with patrol/chase/attack transitions (variant 241))
+  - Tooling: High (Incremental backup CLI using file-hash change detection (variant 241))
 
 ## Next-Day Guidance
 - Keep tasks non-repeating and increase complexity with practical constraints.
