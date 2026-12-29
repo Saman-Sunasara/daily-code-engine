@@ -1464,3 +1464,9 @@ python days/day2/mini_tools.py next-plan --history task_history.json
 - Networking: Selective repeat reliability simulation with out-of-order buffering (variant 241).
 - Game Feature: Enemy finite-state machine with patrol/chase/attack transitions (variant 241).
 - Mini Tool: Incremental backup CLI using file-hash change detection (variant 241).
+
+## Day 242
+- DSA: Union-Find + Kruskal minimum spanning tree (variant 242).
+- Networking: UDP heartbeat monitor with liveness detection and retry logic (variant 242).
+- Game Feature: Event-driven combat loop with cooldown system (variant 242).
+- Mini Tool: Structured log analyzer CLI for level/error aggregation (variant 242).
